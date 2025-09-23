@@ -1,0 +1,56 @@
+<form [formGroup]="courseForm"  (ngSubmit)="onSubmit()">
+    <div>
+        <label>Course Name:</label>
+        <input type="text" placeholder="Enter course name" formControlName="courseName">
+        <div *ngIf="courseForm.get('courseName')?.['invalid'] && (courseForm.get('courseName')?.['touched'] || courseForm.get('courseName')?.['dirty'])">
+            <small *ngIf="courseForm.get('courseName')?.errors?.['required']">
+                course name is required
+            </small>
+        </div>
+    </div>
+
+    <div>
+        <label>Enrollment Count</label>
+        <input type="text" placeholder="Enter enrollment count" formControlName="enrollmentCount">
+        <div *ngIf="courseForm.get('enrollmentCount')?.['invalid'] && (courseForm.get('enrollmentCount')?.['touched'] || courseForm.get('enrollmentCount')?.['dirty'])">
+            <small *ngIf="courseForm.get('enrollmentCount')?.errors?.['required']">
+                enrollment count is required
+            </small>
+        </div>
+    </div>
+
+    <div>
+        <label>Status</label>
+        <input type="text" placeholder="Enter status" formControlName="status">
+        <div *ngIf="courseForm.get('status')?.['invalid'] && (courseForm.get('status')?.['touched'] || courseForm.get('status')?.['dirty'])">
+            <small *ngIf="courseForm.get('status')?.errors?.['required']">
+                status is required
+            </small>
+        </div>
+    </div>
+
+    <div>
+        <label>Publish Date:</label>
+        <input type="text" placeholder="Enter publishDate" formControlName="publishDate">
+        <div *ngIf="courseForm.get('publishDate')?.['invalid'] && (courseForm.get('publishDate')?.['touched'] || courseForm.get('publishDate')?.['dirty'])">
+            <small *ngIf="courseForm.get('publishDate')?.errors?.['required']">
+                publishDate is required
+            </small>
+            <small *ngIf="courseForm.get('publishDate')?.errors?.['retValue']">
+                invalid publishDate
+            </small>
+        </div>
+    </div>
+
+    <div>
+        <label>Category:</label>
+        <input type="text" placeholder="Enter category" formControlName="category">
+        <div *ngIf="courseForm.get('category')?.['invalid'] && (courseForm.get('category')?.['touched'] || courseForm.get('category')?.['dirty'])">
+            <small *ngIf="courseForm.get('category')?.errors?.['required']">
+                category is required
+            </small>
+        </div>
+    </div>
+
+    <input type="submit" value="submit">
+</form>

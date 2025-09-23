@@ -1,0 +1,28 @@
+{
+  "courses": [
+    {
+      "id": "703d",
+      "courseName": "CSE",
+      "enrollmentCount": "12",
+      "status": "Draft",
+      "publishDate": "2025-09-23",
+      "category": "tech"
+    },
+    {
+      "id": "15ef",
+      "courseName": "mech",
+      "enrollmentCount": "54",
+      "status": "published",
+      "publishDate": "2025-09-26",
+      "category": "mech"
+    },
+    {
+      "id": "b5ec",
+      "courseName": "civil",
+      "enrollmentCount": "67",
+      "status": "Draft",
+      "publishDate": "2025-09-28",
+      "category": "mech"
+    }
+  ]
+}
