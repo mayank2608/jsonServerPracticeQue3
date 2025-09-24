@@ -1,0 +1,60 @@
+{
+  "courses": [
+    {
+      "courseName": "CSE",
+      "enrollmentCount": "17",
+      "status": "Draft",
+      "publishDate": "2025-09-23",
+      "category": "tech",
+      "id": "703d"
+    },
+    {
+      "id": "15ef",
+      "courseName": "mech",
+      "enrollmentCount": "54",
+      "status": "published",
+      "publishDate": "2025-09-26",
+      "category": "mech"
+    },
+    {
+      "courseName": "civil",
+      "enrollmentCount": "69",
+      "status": "Draft",
+      "publishDate": "2025-09-28",
+      "category": "mech",
+      "id": "b5ec"
+    },
+    {
+      "id": "4dc6",
+      "courseName": "civil",
+      "enrollmentCount": "68",
+      "status": "Draft",
+      "publishDate": "2025-09-28",
+      "category": "mech"
+    },
+    {
+      "courseName": "CSE",
+      "enrollmentCount": "20",
+      "status": "Draft",
+      "publishDate": "2025-09-23",
+      "category": "tech",
+      "id": "7907"
+    },
+    {
+      "id": "5d8b",
+      "courseName": "CSE",
+      "enrollmentCount": "20",
+      "status": "Draft",
+      "publishDate": "2025-09-23",
+      "category": "tech"
+    },
+    {
+      "courseName": "mech",
+      "enrollmentCount": "91",
+      "status": "published",
+      "publishDate": "2025-09-26",
+      "category": "mech",
+      "id": "a66b"
+    }
+  ]
+}

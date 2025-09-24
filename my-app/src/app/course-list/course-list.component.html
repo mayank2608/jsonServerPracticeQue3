@@ -1,0 +1,22 @@
+<input type="text" (input)="searchCourses($event)">
+<table>
+    <tr>
+        <th>Id:</th>
+        <th>Course Name:</th>
+        <th>Enrollment Count:</th>
+        <th>Publish Date:</th>
+        <th>Status</th>
+        <th>Category</th>
+    </tr>
+    <tr *ngFor="let item of filteredCourses$ | async">
+        <td>{{item.id}}</td>
+        <td>{{item.courseName}}</td>
+        <td>{{item.enrollmentCount}}</td>
+        <td>{{item.publishDate}}</td>
+        <td>{{item.status}}</td>
+        <td>{{item.category}}</td>
+        <td><button [routerLink]="['/course-details',item.id]">View</button></td>
+        <td><button (click)="deletehandler(item.id)">Delete</button></td>
+        <td><button [routerLink]="['/course-form',item.id]">Update</button></td>
+    </tr>
+</table>
